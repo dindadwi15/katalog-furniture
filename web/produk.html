@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Furniture Website - Grid 4x3</title>
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@600;800&family=Poppins:wght@400;600&display=swap" rel="stylesheet" />
+
+  <style>
+    body { font-family: 'Poppins', sans-serif; }
+
+    /* Navbar */
+    .navbar {
+      background-color: #FEF9E1 !important;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    .navbar-nav .nav-link {
+      font-family: 'Inter', sans-serif;
+      font-weight: 500;
+      margin-right: 15px;
+      color: #333;
+      transition: color 0.3s;
+    }
+    .navbar-nav .nav-link:hover { color: #a3001b; }
+    .btn-signup {
+      background-color: #711010;
+      color: white !important;
+      border-radius: 20px;
+      padding: 5px 15px;
+      font-weight: 600;
+      transition: 0.3s;
+    }
+    .btn-signup:hover { background-color: #a3001b; color: #fff !important; }
+
+    /* Card Produk */
+    .produk-card {
+      border: 1px solid #ddd;
+      border-radius: 10px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+      transition: transform 0.3s;
+      display: flex;
+      flex-direction: column;
+      height: 100%;
+      overflow: hidden;
+    }
+    .produk-card:hover { transform: translateY(-5px); }
+
+    .produk-card img {
+      width: 100%;
+      height: 200px;      
+      object-fit: contain;   
+      display: block;
+    }
+
+    .produk-card-body {
+      padding: 1rem;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .produk-card h6 {
+      margin-top: 0.5rem;
+      font-weight: 800; /* judul lebih tebal */
+      font-size: 1.1rem;
+    }
+    .produk-card p {
+      font-size: 0.85rem;
+      margin-bottom: 0.5rem;
+      font-weight: 400; /* deskripsi normal */
+    }
+
+    /* Harga di tengah bawah card */
+    .harga-box {
+      text-align: center;
+      font-weight: 600;
+      font-size: 0.9rem; /* lebih kecil */
+      padding: 0.4rem;
+      background-color: #711010; /* warna latar kuning muda */
+      color: #ffffff; /* warna teks merah gelap */
+      border-radius: 5px;
+      border: 1px solid #ddd;
+      margin-top: 0.5rem;
+    }
+
+   .footer {
+    width: 100%; 
+    border-top: 2px solid #ddd;
+  }
+
+  .footer-title {
+    font-family: 'Inter', sans-serif;
+    font-size: 1.4rem;
+    font-weight: 600;
+    margin-bottom: 1rem;
+  }
+
+  .footer {
+  background-color: #FEF9E1;
+  color: #000; /* ubah warna teks biar kontras */
+}
+
+  .footer-text {
+    font-family: 'Poppins', sans-serif;
+    font-size: 1rem;
+    color: #000000;
+  }
+
+  .footer-links a {
+    font-family: 'Poppins', sans-serif;
+    font-size: 1rem;
+     color: #000000; 
+    text-decoration: none;
+    transition: color 0.3s;
+  }
+
+  .footer-links a:hover {
+   color: #711010; 
+  }
+    /* Responsif */
+    @media (max-width: 992px) {
+      .banner-title {
+        font-size: 2.5rem;
+      }
+      .banner-text {
+        font-size: 1rem;
+      }
+    }
+
+    @media (max-width: 576px) {
+      .banner-title {
+        font-size: 2rem;
+      }
+      .banner-text {
+        font-size: 0.9rem;
+      }
+      .banner-btn {
+        font-size: 0.9rem;
+        padding: 0.5rem 1.2rem;
+      }
+    }
+
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg">
+    <div class="container-fluid">
+      <img src="../foto/logofurniture.png" alt="logo" width="50" />
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+        aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link active" href="beranda.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="produk.html">Produk</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Detail Produk</a></li>
+          <li class="nav-item"><a class="btn btn-signup ms-2" href="#">Sign Up</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Grid Produk 12 Card (4 per baris) -->
+  <div class="container-fluid my-4">
+    <div class="row g-3">
+      <!-- Card 1 -->
+      <div class="col-sm-12 col-md-6 col-lg-3">
+        <div class="produk-card">
+          <img src="../foto/produk1.webp" alt="Produk 1">
+          <div class="produk-card-body">
+            <div>
+              <h6>ADDE</h6>
+              <p>Kursi, Hitam.</p>
+            </div>
+            <div class="harga-box">Rp 1.200.000</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="col-sm-12 col-md-6 col-lg-3">
+        <div class="produk-card">
+          <img src="../foto/produk2.webp" alt="Produk 2">
+          <div class="produk-card-body">
+            <div>
+              <h6>RAK DINDING</h6>
+              <p>Putih.</p>
+            </div>
+            <div class="harga-box">Rp 950.000</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="col-sm-12 col-md-6 col-lg-3">
+        <div class="produk-card">
+          <img src="../foto/produk3.webp" alt="Produk 3">
+          <div class="produk-card-body">
+            <div>
+              <h6>MEJA </h6>
+              <p>cream.</p>
+            </div>
+            <div class="harga-box">Rp 2.500.000</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 4 -->
+      <div class="col-sm-12 col-md-6 col-lg-3">
+        <div class="produk-card">
+          <img src="../foto/produk4.webp" alt="Produk 4">
+          <div class="produk-card-body">
+            <div>
+              <h6>MARRIUS</h6>
+              <p>Hitam.</p>
+            </div>
+            <div class="harga-box">Rp 1.750.000</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 5 -->
+      <div class="col-sm-12 col-md-6 col-lg-3">
+        <div class="produk-card">
+          <img src="../foto/produk5.webp" alt="Produk 5">
+          <div class="produk-card-body">
+            <div>
+              <h6>LEMARI</h6>
+              <p>Hitam.</p>
+            </div>
+            <div class="harga-box">Rp 2.000.000</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 6 -->
+      <div class="col-sm-12 col-md-6 col-lg-3">
+        <div class="produk-card">
+          <img src="../foto/produk6.webp" alt="Produk 6">
+          <div class="produk-card-body">
+            <div>
+              <h6>RAK BUKU</h6>
+              <p>Cokelat.</p>
+            </div>
+            <div class="harga-box">Rp 1.400.000</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 7 -->
+      <div class="col-sm-12 col-md-6 col-lg-3">
+        <div class="produk-card">
+          <img src="../foto/produk7.webp" alt="Produk 7">
+          <div class="produk-card-body">
+            <div>
+              <h6>LEMARI BUFET</h6>
+              <p>KREM.</p>
+            </div>
+            <div class="harga-box">Rp 3.200.000</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 8 -->
+      <div class="col-sm-12 col-md-6 col-lg-3">
+        <div class="produk-card">
+          <img src="../foto/produk8.webp" alt="Produk 8">
+          <div class="produk-card-body">
+            <div>
+              <h6>RAK </h6>
+              <p>Putih, Bisa untuk buku dan tanaman hias.</p>
+            </div>
+            <div class="harga-box">Rp 2.800.000</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 9 -->
+      <div class="col-sm-12 col-md-6 col-lg-3">
+        <div class="produk-card">
+          <img src="../foto/produk9.webp" alt="Produk 9">
+          <div class="produk-card-body">
+            <div>
+              <h6>meja tv</h6>
+              <p>Putih Cream.</p>
+            </div>
+            <div class="harga-box">Rp 1.100.000</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 10 -->
+      <div class="col-sm-12 col-md-6 col-lg-3">
+        <div class="produk-card">
+          <img src="../foto/produk10.webp" alt="Produk 10">
+          <div class="produk-card-body">
+            <div>
+              <h6>BINGKAI KOLASE</h6>
+              <p>Hitam.</p>
+            </div>
+            <div class="harga-box">Rp 1.950.000</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 11 -->
+      <div class="col-sm-12 col-md-6 col-lg-3">
+        <div class="produk-card">
+          <img src="../foto/produk11.jpg" alt="Produk 11">
+          <div class="produk-card-body">
+            <div>
+              <h6>KABINET</h6>
+              <p>Cream.</p>
+            </div>
+            <div class="harga-box">Rp 2.400.000</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 12 -->
+      <div class="col-sm-12 col-md-6 col-lg-3">
+        <div class="produk-card">
+          <img src="../foto/produk 12.webp" alt="Produk 12">
+          <div class="produk-card-body">
+            <div>
+              <h6>SOFA</h6>
+              <p>Biru.</p>
+            </div>
+            <div class="harga-box">Rp 1.800.000</div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+    
+   <!-- Footer -->
+<footer class="footer mt-5">
+  <div class="container-fluid px-5 py-5">
+    <div class="row text-center text-md-start">
+
+      <!-- Kolom 1 -->
+      <div class="col-md-4 mb-4">
+        <h4 class="footer-title">D.Liv</h4>
+        <p class="footer-text">
+          D.Liv adalah tujuan utama anda <br> 
+          untuk desain interior mewah dan modern.
+        </p>
+      </div>
+
+      <!-- Kolom 2 -->
+      <div class="col-md-4 mb-4">
+        <h4 class="footer-title">Our Services</h4>
+        <ul class="list-unstyled footer-links">
+          <li><a href="#">Desain interior</a></li>
+          <li><a href="#">Desain luar ruang</a></li>
+          <li><a href="#">Desain pencahayaan</a></li>
+          <li><a href="#">Desain kantor</a></li>
+        </ul>
+      </div>
+
+      <!-- Kolom 3 -->
+      <div class="col-md-4 mb-4">
+        <h4 class="footer-title">Company</h4>
+        <ul class="list-unstyled footer-links">
+          <li><a href="#">Ulasan</a></li>
+          <li><a href="#">Karier</a></li>
+          <li><a href="#">Penetapan harga</a></li>
+          <li><a href="#">Permintaan pers</a></li>
+        </ul>
+      </div>
+
+    </div>
+  </div>
+</footer> 
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

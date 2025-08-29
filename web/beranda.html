@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Furniture Website</title>
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@600&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+
+  <style> 
+   .navbar {
+      background-color: #FEF9E1 !important;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    .navbar-nav .nav-link {
+      font-family: 'Inter', sans-serif;
+      font-weight: 500;
+      margin-right: 15px;
+      color: #333;
+      transition: color 0.3s;
+    }
+    .navbar-nav .nav-link:hover { color: #a3001b; }
+    .btn-signup {
+      background-color: #711010;
+      color: white !important;
+      border-radius: 20px;
+      padding: 5px 15px;
+      font-weight: 600;
+      transition: 0.3s;
+    }
+    .btn-signup:hover { background-color: #a3001b; color: #fff !important; }
+
+    /* Tombol Sign Up */
+    .btn-signup {
+      background-color: #711010;
+      color: white !important;
+      border-radius: 20px;
+      padding: 5px 15px;
+      font-weight: 600;
+      transition: 0.3s;
+    }
+
+    .btn-signup:hover {
+      background-color: #711010;
+      color: #fff !important;
+    }
+
+    /* Banner */
+    .banner-card {
+      position: relative;
+      overflow: hidden;
+    }
+
+    .banner-card img {
+      width: 100%;
+      height: 100vh;
+      object-fit: cover;
+      filter: brightness(60%);
+    }
+
+    .banner-overlay {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      padding: 5%;
+      color: white;
+      display: flex;
+      flex-direction: column;
+      justify-content: center; 
+    }
+
+    /* Judul */
+    .banner-title {
+      font-family: 'Inter', sans-serif;
+      font-weight: 600;
+      font-size: 3rem;
+      text-align: left;
+      margin-bottom: 1rem;
+      transform: translateY(-40px);
+    }
+
+    /* Deskripsi */
+.banner-text {
+  font-family: 'Poppins', sans-serif;
+  font-weight: 600;
+  font-size: 1.2rem;
+  max-width: 650px;
+  text-align: center;   
+  margin: 4rem auto 2rem auto; 
+  transform: none; 
+}
+
+/* Tombol */
+.banner-btn {
+  font-family: 'Inter', sans-serif;
+  font-weight: 600;
+  font-size: 1rem;
+  background: transparent;
+  border: 2px solid white;
+  color: white;
+  padding: 0.6rem 1.5rem;
+  text-transform: uppercase;
+  text-align: center;
+  width: fit-content;
+  transition: 0.3s ease;
+  border-radius: 30px;
+  margin-top: 300px;
+  transform: none; 
+}
+
+
+    .banner-btn:hover {
+      background: white;
+      color: black;
+    }
+
+    /* Services Section */
+.services {
+  margin-top: 20px;     
+  padding: 60px 0;       
+  background-color: #fff;
+}
+.services h2 {
+  font-family: 'Inter', sans-serif;
+  font-weight: 600;
+  font-size: 2.2rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  text-align: center;
+  margin-bottom: 50px;
+  position: relative;
+  display: inline-block;
+}
+.services h2::after {
+  content: "";
+  display: block;
+  width: 80px;
+  height: 4px;
+  background: black;
+  margin: 12px auto 0;
+  border-radius: 2px;
+}
+.services .card {
+  border-radius: 15px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+.services .card img {
+  border-top-left-radius: 15px;
+  border-top-right-radius: 15px;
+  height: 250px;
+  object-fit: cover;
+}
+.services .card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+.services .card-body {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  text-align: center;
+  padding: 1.5rem;
+}
+.services .card-title {
+  font-family: 'Poppins', sans-serif;
+  font-weight: 600;
+  margin-bottom: 15px;
+}
+.services .card-text {
+  font-family: 'Poppins', sans-serif;
+  font-size: 0.95rem;
+  margin-bottom: 20px;
+}
+.services .btn-link {
+  margin-top: auto;
+  align-self: center;
+  font-family: 'Inter', sans-serif;
+  font-weight: 600;
+  background-color: #f8f9fa;
+  border: 1px solid #ddd;
+  padding: 0.4rem 1.2rem;
+  border-radius: 10px;
+  color: black;
+  transition: 0.3s ease;
+  text-decoration: none;
+}
+.services .btn-link:hover {
+  background-color: black;
+  color: white;
+  text-decoration: none;
+}
+
+.footer {
+    width: 100%; 
+    border-top: 2px solid #ddd;
+  }
+
+  .footer-title {
+    font-family: 'Inter', sans-serif;
+    font-size: 1.4rem;
+    font-weight: 600;
+    margin-bottom: 1rem;
+  }
+
+  .footer {
+  background-color: #FEF9E1;
+  color: #000; /* ubah warna teks biar kontras */
+}
+
+  .footer-text {
+    font-family: 'Poppins', sans-serif;
+    font-size: 1rem;
+    color: #000000;
+  }
+
+  .footer-links a {
+    font-family: 'Poppins', sans-serif;
+    font-size: 1rem;
+     color: #000000; 
+    text-decoration: none;
+    transition: color 0.3s;
+  }
+
+  .footer-links a:hover {
+   color: #711010; 
+  }
+    /* Responsif */
+    @media (max-width: 992px) {
+      .banner-title {
+        font-size: 2.5rem;
+      }
+      .banner-text {
+        font-size: 1rem;
+      }
+    }
+
+    @media (max-width: 576px) {
+      .banner-title {
+        font-size: 2rem;
+      }
+      .banner-text {
+        font-size: 0.9rem;
+      }
+      .banner-btn {
+        font-size: 0.9rem;
+        padding: 0.5rem 1.2rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Navbar -->
+<nav class="navbar navbar-expand-lg">
+    <div class="container-fluid">
+      <!-- Logo -->
+      <img src="../foto/logofurniture.png" alt="logo" width="50">
+
+      <!-- Toggler -->
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" 
+        aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <!-- Menu -->
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link active" href="beranda.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="produk.html">Produk</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Detail Produk</a></li>
+          <li class="nav-item">
+           <a class="btn btn-signup ms-2" href="#">Sign Up</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Banner -->
+  <div class="banner-card">
+    <img src="../foto/furniture0.jpg" alt="Furniture Banner">
+    <div class="banner-overlay">
+      <h1 class="banner-title">Make Your Home <br> Modern Design</h1>
+      <p class="banner-text">
+        Masuki dunia di mana seni Desain Interior dirancang dengan cermat untuk memadukan keanggunan yang tak lekang oleh waktu dan inovasi modern yang mutakhir. 
+        Memungkinkan Anda untuk mengubah ruang hunian menjadi puncak kemewahan dan kecanggihan.
+      </p>
+      <a href="#" class="banner-btn">Shop Now</a>
+    </div>
+  </div>
+
+  <!-- Service Section -->
+  <section class="services">
+    <div class="container text-center">
+      <!--judul-->
+      <h2 class="mb-5">SERVICES WE OFFER</h2>
+
+      <!--Card Service-->
+      <div class="row g-4">
+
+        <!--Card 1-->
+        <div class="col-md-4">
+          <div class="card h-100 shadow-sm border-0">
+            <img src="../foto/furniture1.jpg">
+            <div class="card-body">
+              <h5 class="card-title">COSTUM MENUS</h5>
+              <p class="card-text">Kami menyidiakan menu yang bisa disesuaikan dengan kebutuhan dan gaya ruangan anda. Kami siap membantu menciptakan tampilan terbaik sesuai keinginan anda.</p>
+              <a href="#" class="btn btn-link">Selengkapnya</a>
+            </div>
+          </div>
+        </div>
+
+        <!--Card 2-->
+        <div class="col-md-4">
+          <div class="card h-100 shadow-sm border-0">
+            <img src="../foto/furniture2.jpg">
+            <div class="card-body">
+              <h5 class="card-title">SMARTEST WAY</h5>
+              <p class="card-text">Cara paling cerdas untuk menata dan mempercantik ruangan anda. Kami menawrkan solusi yang efisien, stylish, dan praktis untuk setiap sudut rumah.</p>
+              <a href="#" class="btn btn-link">Selengkapnya</a>
+            </div>
+          </div>
+        </div>
+
+        <!--Card 3-->
+        <div class="col-md-4">
+          <div class="card h-100 shadow-sm border-0">
+            <img src="../foto/furniture3.jpg">
+            <div class="card-body">
+              <h5 class="card-title">USER FRIENDLY</h5>
+              <p class="card-text">Desain yang ramah pengguna dan mudah diakses. Kami memastikan kenyamanan dan kemudahan dalam setiap layanan yang kami berikan.</p>
+              <a href="#" class="btn btn-link">Selengkapnya</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section> 
+
+<!-- Footer -->
+<footer class="footer mt-5">
+  <div class="container-fluid px-5 py-5">
+    <div class="row text-center text-md-start">
+
+      <!-- Kolom 1 -->
+      <div class="col-md-4 mb-4">
+        <h4 class="footer-title">D.Liv</h4>
+        <p class="footer-text">
+          D.Liv adalah tujuan utama anda <br> 
+          untuk desain interior mewah dan modern.
+        </p>
+      </div>
+
+      <!-- Kolom 2 -->
+      <div class="col-md-4 mb-4">
+        <h4 class="footer-title">Our Services</h4>
+        <ul class="list-unstyled footer-links">
+          <li><a href="#">Desain interior</a></li>
+          <li><a href="#">Desain luar ruang</a></li>
+          <li><a href="#">Desain pencahayaan</a></li>
+          <li><a href="#">Desain kantor</a></li>
+        </ul>
+      </div>
+
+      <!-- Kolom 3 -->
+      <div class="col-md-4 mb-4">
+        <h4 class="footer-title">Company</h4>
+        <ul class="list-unstyled footer-links">
+          <li><a href="#">Ulasan</a></li>
+          <li><a href="#">Karier</a></li>
+          <li><a href="#">Penetapan harga</a></li>
+          <li><a href="#">Permintaan pers</a></li>
+        </ul>
+      </div>
+
+    </div>
+  </div>
+</footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
